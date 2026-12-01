@@ -5,6 +5,7 @@ description: 一款网页叙事解谜游戏。在《再见之前》中，玩家�
 aiPolished: false
 image: /assets/images/jitui/reset-hospital.webp
 imageColor: "#59647d"
+video: /assets/videos/reset-demo.mp4
 tags: ["TypeScript", "叙事解谜", "AI 问询"]
 category: 游戏
 comment: false
