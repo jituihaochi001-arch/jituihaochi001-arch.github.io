@@ -3,7 +3,7 @@ title: 3D 元素射击 Demo
 published: 2026-09-20
 description: 把「手感」拆成一条条可调的链路：输入 → 位移 → 瞄准 → 命中 → 反馈，每一段都能单独调。
 aiPolished: false
-image: /assets/images/jitui/work-shooter.jpg
+image: /assets/images/jitui/elemental-war-cover.webp
 imageColor: "#93b8d6"
 tags: ["Unity", "URP", "射击"]
 category: 游戏
