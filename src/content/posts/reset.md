@@ -3,7 +3,7 @@ title: 副本管理员的日常 · RESET
 published: 2026-12-01
 description: 一款网页叙事解谜游戏。在《再见之前》中，玩家走访医院、公寓与实验室，通过搜证和海龟汤式问询复核一起生命维持终止事件。
 aiPolished: false
-image: /assets/images/jitui/reset-hospital.webp
+image: /assets/images/jitui/reset-menu.webp
 imageColor: "#59647d"
 video: /assets/videos/reset-demo.mp4
 tags: ["TypeScript", "叙事解谜", "AI 问询"]
