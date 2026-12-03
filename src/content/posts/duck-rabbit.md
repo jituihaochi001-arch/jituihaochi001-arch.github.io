@@ -5,6 +5,7 @@ description: 鸭会游、兔会跳，共用一具身体与一双眼睛的双形�
 aiPolished: false
 image: /assets/images/jitui/duck-rabbit-cover.webp
 imageColor: "#9db3bb"
+video: /assets/videos/duck-rabbit-demo.mp4
 tags: ["Godot", "GDScript", "解谜平台", "关卡设计"]
 category: 游戏
 comment: false
@@ -13,8 +14,6 @@ comment: false
 ## 游戏简介
 
 一家把什么东西都编成号的研究所，白天做实验，晚上只有值班室亮着灯。两个夜班除虫工进去干活，一个被抓走了，另一个回去救她。两个人一起碰翻了一瓶没有编号的药水，然后变成同一个东西——一个会游，一个会跳，共用一具身体、一双眼睛。为了解决当下困境，他们开始了一系列探索。
-
-我负责这款作品的**关卡策划 / 程序**。
 
 ## 核心玩法
 
