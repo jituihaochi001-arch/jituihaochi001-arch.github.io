@@ -45,14 +45,6 @@ comment: false
 - **导出修复**：Windows 导出模板里 `AUTOWRAP_WORD` 对中文不换行，改用 `AUTOWRAP_WORD_SMART` + `BREAK_GRAPHEME_BOUND` 测量，解决导出版文本溢出对话框的问题。
 - **验证**：`verify_wave_balance.tscn` 可在无头模式下重复跑 16,000+ 项数值与流程检查，并用自动截图脚本输出四关实机画面。
 
-## 项目分工
-
-《寻烽客》由仓库创建者与 ToT-lol 共同完成。我负责整体整合、构建导出与参赛材料整理，并参与程序与关卡调整。
-
-## 关于 AI
-
-美术使用 OpenAI GPT Image、DeepSeek-V3 + Kimi、Seedream 5.5 生成后人工修整；音效由 AI 音频工具生成后剪辑。完整工具、素材来源与许可见仓库 README 的 AIGC 声明与第三方素材表。
-
 ## 相关链接
 
 - [AtomGit 源码](https://atomgit.com/cx25410/XunFengKe)
