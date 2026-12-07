@@ -5,6 +5,7 @@ description: 单机塔防 × 东方山海魔幻 × 明代海防。唤醒永强�
 aiPolished: false
 image: /assets/images/jitui/xunfengke-cover.webp
 imageColor: "#e7a63e"
+video: /assets/videos/xunfengke-demo.mp4
 tags: ["Godot", "GDScript", "塔防", "国风", "关卡设计"]
 category: 游戏
 comment: false
